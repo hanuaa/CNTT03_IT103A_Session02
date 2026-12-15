@@ -7,9 +7,9 @@
 
 2. 
 - Tách B thành 3 phần 
-+ https://
-+ kytucxa.example
-+ /phong-tu-hoc/index.html
++ https:// :  để biết cách quy tắc giao tiếp và trao đổi dữ liệu an toàn mã hóa với máy chủ web.
++ kytucxa.example : để xác định và tìm ra đúng máy chủ đang lưu trữ website trên mạng.
++ /phong-tu-hoc/index.html : chỉ định vị trí thư mục và tệp cụ thể cần yêu cầu/lấy từ máy chủ đó.
 -  Giúp chia địa chỉ IP của máy chủ trên mạng, đường dẫn xác định vị trí tệp cụ thể cần lấy trên máy chủ đó 
 3. 
 - Dự đoán báo lỗi khi truy cập A thông báo lỗi: # Không thể truy cập vào tệp của bạn
